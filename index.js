@@ -6,23 +6,23 @@ const historyBtn = document.querySelector("#historyBtn");
 const aiassBtn = document.querySelector("#aiass");
 
 totalBtn.addEventListener("click", function () {
-    window.location.href = "/dashboard.html";
+    window.location.href = "dashboard.html";
 });
 
 itemsBtn.addEventListener("click", function () {
-    window.location.href = "/dashboard.html";
+    window.location.href = "dashboard.html";
 });
 
 consumeBtn.addEventListener("click", function () {
-    window.location.href = "/dashboard.html";
+    window.location.href = "dashboard.html";
 });
 
 historyBtn.addEventListener("click", function () {
-    window.location.href = "/dashboard.html";
+    window.location.href = "dashboard.html";
 });
 
 aiassBtn.addEventListener("click", function () {
-    window.location.href = "/bot.html";
+    window.location.href = "bot.html";
 });
 
 

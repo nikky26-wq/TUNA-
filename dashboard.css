@@ -313,3 +313,18 @@ td input[type="number"] {
   opacity: 0.6;
   cursor: not-allowed;
 }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.body {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+    width: 100%;
+}
