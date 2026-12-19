@@ -1,0 +1,133 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    background-color: #273f48;
+    color: #F5ECE0;
+    padding: 10px;
+
+}
+
+#navigation {   
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    text-align: end;
+    font-size:18px;
+    padding: 10px 5px 10px 0px;
+    background-color: #e9d8c3;
+}
+
+a {
+    margin-right: 20px;
+    color: #273f48;
+    font-weight: 600;
+}
+
+button {
+    font-size: 15px;
+    padding: 10px 15px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+#total {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 50px;
+    margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
+}
+
+#add {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 60px;
+    margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
+}
+
+#consumption {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 55px;
+    margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
+}
+
+#history {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 75px;
+    margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
+}
+
+#AI {
+    grid-column-start: 2;
+    grid-column-end: 4;
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 180px;
+    margin-top: 50px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
+}
+
+.flex {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    grid-template-rows: repeat(2, 200px);
+    grid-gap: 10px 10px;
+    justify-content: space-around;
+    align-content: space-around;
+}
+
+
+.body {
+    padding : 0px 0px 40px 0px;
+    background-color: #dbdbdb;
+    background-image: url(Fresh\ Market\ Produce\ Border-3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h4 {
+    display: inline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 0px;
+    font-size: 20px;
+    background-color: #273f48;
+    color: #F5ECE0;
+    padding: 10px;
+}
+
+button, a {
+     transition-property: all;
+     transition-duration: 1s;
+}
+
+a:hover {
+    font-size: 20px;
+}
+
+button:hover {
+    font-size: 18px;
+    background-color: #273f48;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+
+}

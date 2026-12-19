@@ -1,0 +1,315 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    background-color: #273f48;
+    color: #F5ECE0;
+    padding: 10px;
+
+}
+
+#navigation {   
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    text-align: end;
+    font-size:18px;
+    padding: 10px 5px 10px 0px;
+    background-color: #c3c3c1;
+}
+
+a {
+    margin-right: 20px;
+    color: #273f48;
+    font-weight: 600;
+}
+
+caption {
+    font-size: 30px;
+    font-weight: 600;
+    color: #444078;
+    background-color: #d9d7d5;
+    margin: 20px 0px 20px 0px;
+    border: 2px solid #697a81;
+}
+
+.body {
+    padding : 0px 0px 33px 0px;
+    background-color: #dfe1e4;
+}
+
+table {
+    width: 90%;
+    text-align: center;
+    padding: 10px 10px 10px 10px;
+    margin: 0px 0px 0px 50px;
+}
+
+input {
+    background-color: #dfe1e4;
+}
+
+h4 {
+    display: inline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom:0px;
+    font-size: 20px;
+    background-color: #273f48;
+    color: #F5ECE0;
+    padding: 10px;
+}
+
+button, a {
+    transition-property: all;
+    transition-duration: 1s;
+}
+
+a:hover {
+   font-size: 20px;
+}
+
+button:hover {
+   font-size: 18px;
+   background-color: #273f48;
+   color: rgb(255, 255, 255);
+   cursor: pointer;
+
+}
+
+#addGrocery{
+    padding:8px;
+    margin-left:85%;
+    margin-top:15px;
+    border-radius:4px;
+}
+
+/*      THE POP UP STYLING  */
+
+
+dialog#groceryModal {
+  margin: auto;
+  width: min(400px, calc(100vw - 32px));
+  padding: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+  background: #ffffff;
+  color: #0f172a;
+}
+
+dialog#groceryModal[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog#groceryModal::backdrop {
+  background: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(4px);
+}
+
+#groceryForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px;
+}
+
+#groceryForm h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+#groceryForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+#groceryForm input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+#groceryForm input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
+}
+
+#groceryForm menu {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+#groceryForm button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#cancelGrocery {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+#groceryForm button[type="submit"] {
+  background: #16a34a;
+  color: #ffffff;
+}
+.loading-row td {
+  text-align: center;
+  padding: 16px;
+  color: #64748b;
+  font-style: italic;
+}
+
+/*    HIGHTLIGHT    */
+.stock-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.row-low {
+  background-color: #fef2f2;
+}
+.stock-badge.low {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.row-medium {
+  background-color: #fffbeb;
+}
+.stock-badge.medium {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.stock-badge.ok {
+  background-color: #ecfdf5;
+  color: #047857;
+}
+
+/* input consumption */
+/* Table cells aur inputs ko center align karne ke liye */
+/* Table cells alignment */
+table th,
+table td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 10px 12px;
+}
+
+/* Consumption + Date inputs ka matching clean look */
+td input[type="number"],
+td input[type="date"] {
+  display: block;
+  margin: 0 auto;
+  height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: inherit;
+  font-size: 14px;
+  text-align: center;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+td input[type="number"] {
+  width: 115px;
+}
+
+td input[type="date"] {
+  width: 150px;
+  cursor: pointer;
+}
+
+/* Hover aur focus states */
+td input[type="number"]:hover,
+td input[type="date"]:hover {
+  border-color: #9ca3af;
+  background-color: #f9fafb;
+}
+
+td input[type="number"]:focus,
+td input[type="date"]:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Date picker icon ko clean align karne ke liye */
+td input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+td input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+  background-color: #f3f4f6;
+}
+
+/* Number input ke up/down spinner arrows hatane ke liye */
+td input[type="number"]::-webkit-inner-spin-button,
+td input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+td input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Delete button matching polish */
+.delete-btn {
+  padding: 6px 12px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.delete-btn:hover:not(:disabled) {
+  background-color: #fee2e2;
+  border-color: #f87171;
+}
+
+.delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

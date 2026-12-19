@@ -1,0 +1,150 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+  background-color: #273f48;
+  color: #F5ECE0;
+  padding: 10px;
+
+}
+
+#navigation {   
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  text-align: end;
+  font-size:18px;
+  padding: 10px 5px 10px 0px;
+  background-color: #c3c3c1;
+}
+
+a {
+  margin-right: 20px;
+  color: #273f48;
+  font-weight: 600;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient( to right, #636fa4, #e8cbc0);
+    font-family: Arial, sans-serif;
+  }
+  
+  .tuna-chat {
+    max-width: 500px;
+    margin: 200px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+  
+  .tuna-chat h2 {
+    color: #636fa4;
+    margin-bottom: 5px;
+  }
+  
+  #chat-box {
+    height: 300px;
+    overflow-y: auto;
+    padding: 15px;
+    margin: 20px 0;
+    background: #f7f3f5;
+    border-radius: 25px;
+  }
+  
+  .bot-message {
+    background: #e8cbc0;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+
+  #tuna-form {
+    display: flex;
+    gap: 8px;
+  }
+  
+  #food-question {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    outline: none;
+  }
+  
+  #food-question:focus {
+    border-color: #636fa4;
+  }
+  
+  #tuna-form button {
+    background: #636fa4;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  #tuna-form button:hover {
+    background: #3f3836;
+    color: #ffffff;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+  }
+
+  .user-message {
+    background: #636fa4;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px 0 10px auto;
+    max-width: 85%;
+    width: fit-content;
+}
+
+.bot-message {
+    background: #e8cbc0;
+    color: #333;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px auto 10px 0;
+    max-width: 85%;
+    width: fit-content;
+}
+
+
+footer {
+  text-align: center;
+  margin-bottom: 100px;
+  font-size: 20px;
+  background-color: #273f48;
+  color: #F5ECE0;
+  padding: 10px;
+}
+
+button, a {
+  transition-property: all;
+  transition-duration: 1s;
+}
+
+a:hover {
+ font-size: 20px;
+}
+
+button:hover {
+ font-size: 18px;
+ background-color: #273f48;
+ color: rgb(255, 255, 255);
+ cursor: pointer;
+
+}

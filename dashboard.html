@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <h1>Welcome to <span id="Tuna">TUNA</span> Dashboard !</h1>
+    <div id="navigation">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="nutrient.html">Nutritions</a>
+    </div>
+    <div class="body">
+        <button id = "addGrocery"> Add Grocery </button>
+
+        <dialog id="groceryModal">
+  <form id="groceryForm" method="dialog">
+    <h3>Add Grocery</h3>
+
+    <label>
+      Item
+      <input type="text" id="itemInput" required />
+    </label>
+
+    <label>
+      Unit
+      <input type="text" id="unitInput" placeholder="kg, pcs, packet" required />
+    </label>
+
+    <label>
+      Quantity
+      <input type="number" id="remainingInput" min="0" step="any" required />
+    </label>
+
+    <menu>
+      <button type="button" id="cancelGrocery">Cancel</button>
+      <button type="submit">Add</button>
+    </menu>
+  </form>
+</dialog>
+     <!-- SECRET -->
+
+        <table border="1">
+            <caption>Grocery List</caption>
+            
+            <thead>
+                    <th>No.</th>
+                    <th>Items</th>
+                    <th>Unit</th>
+                    <th>Remaining</th>
+                    <th>Consumption</th>
+                    <th>Deducted Date</th>
+            </thead>
+            <tbody>
+                <!-- <tr>
+                    <td>1</td>
+                    <td>Tomato</td>
+                    <td>g</td>
+                    <td>3000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Onion</td>
+                    <td>g</td>
+                    <td>4500</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Potato</td>
+                    <td>g</td>
+                    <td>8000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Rice</td>
+                    <td>g</td>
+                    <td>10000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Wheat Flour</td>
+                    <td>g</td>
+                    <td>15000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Milk</td>
+                    <td>ml</td>
+                    <td>3000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Curd</td>
+                    <td>g</td>
+                    <td>800</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Cooking Oil</td>
+                    <td>ml</td>
+                    <td>2500</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Dal</td>
+                    <td>g</td>
+                    <td>3000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Sugar</td>
+                    <td>g</td>
+                    <td>1200</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>Salt</td>
+                    <td>g</td>
+                    <td>1000</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>Egg</td>
+                    <td>dozen</td>
+                    <td>12</td>
+                    <td><input type="number"></td>
+                    <td><input type="date"></td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+    <footer>
+    <i class="fa-solid fa-heart"></i>
+    <h4>Made by <span id="Tuna">TUNA</span>!</h4>
+</footer>
+
+<script src = "dashboard.js"></script>
+</body>
+
+</html>
