@@ -93,7 +93,7 @@ button, a {
 }
 
 a:hover {
-   font-size: 20px;
+   font-size: 22px;
 }
 
 button:hover {
@@ -345,5 +345,5 @@ body {
 
 footer {
     margin-top: auto;
-    width: 100%;
+    width: 98.9%;
 }
